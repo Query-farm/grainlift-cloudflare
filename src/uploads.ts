@@ -46,6 +46,8 @@ export class R2Uploads {
         uploadUrl: await this.url(key, "PUT", expires),
         downloadUrl: await this.url(key, "GET", expires),
         expiresAt: new Date(expires),
+        // VGI-RPC protocol 3.4 seals the object key into the argument reference.
+        objectId: key,
       };
     },
   };

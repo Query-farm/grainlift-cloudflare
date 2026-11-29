@@ -15,7 +15,7 @@
     "types": "wrangler types"
   },
   "dependencies": {
-    "@query-farm/grainlift": "github:Query-farm/grainlift-typescript#0ea316b138e662bb2630a8b07fba68e97909a5ca"
+    "@query-farm/grainlift": "github:Query-farm/grainlift-typescript#5835f8d595df3747257f5696333bd4c9809537cf"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260930.2",
